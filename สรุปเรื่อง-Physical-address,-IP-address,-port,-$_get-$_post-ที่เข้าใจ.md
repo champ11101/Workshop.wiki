@@ -13,7 +13,7 @@ Welcome to the Workshop wiki!
 ลิ้งที่อ่านเพิ่มเติมเรื่อง PORT, IP : [http://meewebfree.com/site/start-website-builder/458-all-about-http-port-80-https-port-443](http://meewebfree.com/site/start-website-builder/458-all-about-http-port-80-https-port-443)
 
 # การรับ-ส่งข้อมูลแบบ GET, POST
-สิ่งที่เข้าใจ : การส่งข้อมูลจากฟอร์มมี 2 แบบ คือ GET และ POST กำหนดภายในแท็กฟอร์มดังนี้ method="get" หรือ method="post"  
+สิ่งที่เข้าใจ : ใน PHP มีการส่งข้อมูลจากฟอร์ม 2 แบบ คือ GET และ POST กำหนดภายในแท็กฟอร์มดังนี้ method="get" หรือ method="post"  
 
 แบบ GET จะเป็นการส่งค่าผ่านทาง URL สามารถมองเห็นได้ สามารถเข้ารหัสได้(ยังทำไม่เป็น) มีการจำกัดขนาดของข้อมูลที่จะส่ง ตัวอย่าง URL ที่ส่งไปโดย GET `http://www.doesystem.com/welcome.php?name=doe&age=25` ส่งค่า name=doe และ age=25 ไปยัง `http://www.doesystem.com/welcome.php` การรับข้อมูลแบบ GET ในภาษา PHP จะใช้ตัวแปร $_GET ในการรับข้อมูล
 
